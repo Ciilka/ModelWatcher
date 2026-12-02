@@ -1015,6 +1015,20 @@
           "display_name": "Gemini 4 Hydrogen"
         },
         {
+          "id": "models/gemini-4-live",
+          "name": "models/gemini-4-live",
+          "owned_by": "google",
+          "object": "model",
+          "display_name": "Gemini 4 Live"
+        },
+        {
+          "id": "models/gemini-4-live-translate",
+          "name": "models/gemini-4-live-translate",
+          "owned_by": "google",
+          "object": "model",
+          "display_name": "Gemini 4 Live Translate"
+        },
+        {
           "id": "models/gemini-4-neon",
           "name": "models/gemini-4-neon",
           "owned_by": "google",
