@@ -1085,6 +1085,13 @@
           "display_name": "Nano Banana 2.1"
         },
         {
+          "id": "models/gemini-nano-banana-3",
+          "name": "models/gemini-nano-banana-3",
+          "owned_by": "google",
+          "object": "model",
+          "display_name": "Nano Banana 3"
+        },
+        {
           "id": "models/gemini-omni-1.1-flash",
           "name": "models/gemini-omni-1.1-flash",
           "owned_by": "google",
