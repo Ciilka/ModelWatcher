@@ -1134,6 +1134,20 @@
           "display_name": "Gemini Robotics-ER 2 Streaming Preview"
         },
         {
+          "id": "models/gemini-transcribe-1",
+          "name": "models/gemini-transcribe-1",
+          "owned_by": "google",
+          "object": "model",
+          "display_name": "Gemini Transcribe 1"
+        },
+        {
+          "id": "models/gemini-transcribe-live-1",
+          "name": "models/gemini-transcribe-live-1",
+          "owned_by": "google",
+          "object": "model",
+          "display_name": "Gemini Transcribe Live 1"
+        },
+        {
           "id": "models/gemma-4-26b-a4b-it",
           "name": "models/gemma-4-26b-a4b-it",
           "owned_by": "google",
