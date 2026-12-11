@@ -375,6 +375,13 @@
           "shutdown_date": null
         },
         {
+          "id": "gpt-6.3-astra",
+          "name": "gpt-6.3-astra",
+          "owned_by": "system",
+          "object": "model",
+          "shutdown_date": null
+        },
+        {
           "id": "gpt-audio",
           "name": "gpt-audio",
           "owned_by": "system",
