@@ -319,6 +319,13 @@
           "shutdown_date": null
         },
         {
+          "id": "gpt-6-luna-healthcare",
+          "name": "gpt-6-luna-healthcare",
+          "owned_by": "system",
+          "object": "model",
+          "shutdown_date": null
+        },
+        {
           "id": "gpt-6-sol",
           "name": "gpt-6-sol",
           "owned_by": "system",
@@ -342,6 +349,13 @@
         {
           "id": "gpt-6.1-terra",
           "name": "gpt-6.1-terra",
+          "owned_by": "system",
+          "object": "model",
+          "shutdown_date": null
+        },
+        {
+          "id": "gpt-6.1-terra-healthcare",
+          "name": "gpt-6.1-terra-healthcare",
           "owned_by": "system",
           "object": "model",
           "shutdown_date": null
