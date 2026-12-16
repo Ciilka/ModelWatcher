@@ -1001,6 +1001,13 @@
           "display_name": "Gemini Decision 1"
         },
         {
+          "id": "models/gemini-decision-2",
+          "name": "models/gemini-decision-2",
+          "owned_by": "google",
+          "object": "model",
+          "display_name": "Gemini Decision 2"
+        },
+        {
           "id": "models/gemini-embedding-001",
           "name": "models/gemini-embedding-001",
           "owned_by": "google",
@@ -1148,11 +1155,11 @@
           "display_name": "Lyria 3.5"
         },
         {
-          "id": "models/lyria-realtime-exp",
-          "name": "models/lyria-realtime-exp",
+          "id": "models/lyria-4",
+          "name": "models/lyria-4",
           "owned_by": "google",
           "object": "model",
-          "display_name": "Lyria Realtime Experimental"
+          "display_name": "Lyria 4"
         },
         {
           "id": "models/nano-banana-pro-preview",
