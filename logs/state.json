@@ -1043,6 +1043,20 @@
           "display_name": "Gemini Flash-Lite Latest"
         },
         {
+          "id": "models/gemini-live-1",
+          "name": "models/gemini-live-1",
+          "owned_by": "google",
+          "object": "model",
+          "display_name": "Gemini Live 1"
+        },
+        {
+          "id": "models/gemini-live-duplex-1",
+          "name": "models/gemini-live-duplex-1",
+          "owned_by": "google",
+          "object": "model",
+          "display_name": "Gemini Live Duplex 1"
+        },
+        {
           "id": "models/gemini-nano-banana-2.1",
           "name": "models/gemini-nano-banana-2.1",
           "owned_by": "google",
