@@ -508,6 +508,13 @@
           "shutdown_date": null
         },
         {
+          "id": "gpt-live-1.2",
+          "name": "gpt-live-1.2",
+          "owned_by": "system",
+          "object": "model",
+          "shutdown_date": null
+        },
+        {
           "id": "gpt-live-transcribe",
           "name": "gpt-live-transcribe",
           "owned_by": "system",
@@ -966,6 +973,13 @@
           "display_name": "Gemini 4 Carbon"
         },
         {
+          "id": "models/gemini-4-helium",
+          "name": "models/gemini-4-helium",
+          "owned_by": "google",
+          "object": "model",
+          "display_name": "Gemini 4 Helium"
+        },
+        {
           "id": "models/gemini-4-hydrogen",
           "name": "models/gemini-4-hydrogen",
           "owned_by": "google",
@@ -1041,6 +1055,13 @@
           "owned_by": "google",
           "object": "model",
           "display_name": "Gemini Flash-Lite Latest"
+        },
+        {
+          "id": "models/gemini-helium",
+          "name": "models/gemini-helium",
+          "owned_by": "google",
+          "object": "model",
+          "display_name": "Gemini Helium"
         },
         {
           "id": "models/gemini-live-1",
